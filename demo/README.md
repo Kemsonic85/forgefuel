@@ -1,5 +1,7 @@
 # ForgeFuel browser demo
 
+[Open ForgeFuel on GitHub Pages](https://kemsonic85.github.io/forgefuel/)
+
 This branch builds a standalone demo under dist-demo. It uses sql.js in the browser and stores a SQLite snapshot in IndexedDB. No Express service or shared account is required. Use fictional data. Browser storage is local to the origin and profile, can be deleted by the browser and is accessible to scripts on the same origin. Use one tab at a time. JSON export is available in Settings.
 
 Use Node 24 from the repository root.
