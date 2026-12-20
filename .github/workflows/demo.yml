@@ -10,13 +10,13 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '24'
       - run: npm install --no-save sql.js@1.13.0 idb-keyval@6.2.2 playwright@1.56.1
@@ -29,7 +29,7 @@ jobs:
   publish:
     needs: build
     if: github.event.repository.private == false && github.ref == 'refs/heads/demo'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
